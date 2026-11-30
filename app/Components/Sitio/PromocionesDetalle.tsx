@@ -32,6 +32,7 @@ export default function PromocionesDetalle() {
 
       {CAPITULOS.map((c, i) => {
         const Icono = ICONOS[c.id];
+        const chica = c.fotos[1];
         return (
           <Reveal
             key={c.id}
@@ -45,8 +46,11 @@ export default function PromocionesDetalle() {
                 <div className={styles.fotoGrande}>
                   <Image src={c.fotos[0].src} alt={c.fotos[0].alt} fill sizes="(min-width: 1024px) 45vw, 100vw" />
                 </div>
-                <div className={styles.fotoChica}>
-                  <Image src={c.fotos[1].src} alt={c.fotos[1].alt} fill sizes="(min-width: 1024px) 20vw, 45vw" />
+                <div
+                  className={`${styles.fotoChica} ${chica.proporcion ? styles.vertical : ""}`}
+                  style={chica.proporcion ? { aspectRatio: chica.proporcion } : undefined}
+                >
+                  <Image src={chica.src} alt={chica.alt} fill sizes="(min-width: 1024px) 20vw, 45vw" />
                 </div>
                 <span className={styles.sello} aria-hidden="true">
                   <Icono size={28} />

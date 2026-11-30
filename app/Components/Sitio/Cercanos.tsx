@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowRight, Gallery } from "reicon-react";
 
 import Reveal from "../Reveal/Reveal";
 import Cabecera from "../Comercial/Cabecera";
-import { CERCANOS } from "../../lib/contenido";
+import { CERCANOS, PANORAMICA_CERCANOS } from "../../lib/contenido";
 import { useSnapCarousel } from "../../lib/useSnapCarousel";
 
 import comun from "../Comercial/comercial.module.css";
@@ -64,6 +64,17 @@ export default function Cercanos({ id = "cercanos", etiqueta = "Destinos recomen
             </article>
           ))}
         </div>
+
+        <figure className={styles.panoramica} data-reveal data-entrada="sube">
+          <Image
+            src={PANORAMICA_CERCANOS.src}
+            alt={PANORAMICA_CERCANOS.alt}
+            width={PANORAMICA_CERCANOS.ancho}
+            height={PANORAMICA_CERCANOS.alto}
+            sizes="(min-width: 1680px) 1552px, 92vw"
+          />
+          <figcaption>{PANORAMICA_CERCANOS.pie}</figcaption>
+        </figure>
 
         {/* Las licencias CC piden el crédito: va plegado, no sobre las fotos. */}
         <details className={styles.creditos}>

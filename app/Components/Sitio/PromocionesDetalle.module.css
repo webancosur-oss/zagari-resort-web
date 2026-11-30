@@ -92,6 +92,11 @@
   box-shadow: 0 18px 40px rgba(23, 33, 28, 0.18);
 }
 
+/* Foto vertical entera: más angosta para que no tape la grande. */
+.vertical {
+  width: 34%;
+}
+
 .alterno .fotoChica {
   border-color: var(--zg-panel);
 }

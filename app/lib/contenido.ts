@@ -22,6 +22,8 @@ export const AVISO_IMAGENES = "Imágenes referenciales sujetas a variación del 
 export interface Foto {
   src: string;
   alt: string;
+  /** Proporción real (CSS, p. ej. "9 / 16") cuando la foto debe verse entera. */
+  proporcion?: string;
 }
 
 /** Foto con licencia libre: el crédito se muestra junto a la imagen. */
@@ -158,8 +160,8 @@ export const CERCANOS: Cercano[] = [
     distancia: "San Ramón",
     texto: "Una roca sobre las nubes con el valle de Chanchamayo a tus pies: el atardecer más alto de San Ramón.",
     foto: {
-      src: `${P}/mirador-los-antis-roca.webp`,
-      alt: "Visitante sentada sobre la roca del mirador Los Antis frente al valle de Chanchamayo",
+      src: `${P}/mirador-los-antis.webp`,
+      alt: "Dos personas sentadas sobre la roca del mirador Los Antis frente al valle de Chanchamayo",
     },
   },
   {
@@ -236,6 +238,15 @@ export const CERCANOS: Cercano[] = [
     foto: { src: `${P}/paseo-los-valientes.webp`, alt: "Camino tallado en la roca del cañón en el Paseo Los Valientes" },
   },
 ];
+
+/** Panorámica completa: se muestra a todo el ancho, sin recortar. */
+export const PANORAMICA_CERCANOS = {
+  src: `${P}/panoramica-los-antis.webp`,
+  alt: "Panorámica desde el mirador: una visitante sentada sobre una roca frente al valle de Chanchamayo",
+  ancho: 3200,
+  alto: 737,
+  pie: "Mirador Los Antis: el valle de Chanchamayo desde las rocas.",
+};
 
 /** Lugares por los que pasa el camino desde San Ramón (brochure). */
 export const EN_EL_CAMINO = [
@@ -568,7 +579,7 @@ export const CAPITULOS: Capitulo[] = [
     ],
     fotos: [
       { src: "/assets/images/heroes/entrada-zagari.webp", alt: "Reja de ingreso y tótem de Zagari Resort Club" },
-      { src: "/assets/images/experiences/cosecha-biohuerto.webp", alt: "Visitante cosechando una fruta en el biohuerto" },
+      { src: "/assets/images/experiences/cosecha-biohuerto-entera.webp", alt: "Visitante cosechando una fruta en el biohuerto", proporcion: "9 / 16" },
     ],
     acciones: [
       { label: "Quiero ser propietario", href: "/lotes", destacada: true },
@@ -606,7 +617,7 @@ export const CAPITULOS: Capitulo[] = [
     ],
     fotos: [
       { src: "/assets/images/amenities/element-tierra-restaurant.webp", alt: "Restaurante de madera del club" },
-      { src: "/assets/images/experiences/bosque-bambu.webp", alt: "Visitante entre los tallos de un bosque de bambú" },
+      { src: "/assets/images/experiences/bosque-bambu-entero.webp", alt: "Visitante entre los tallos de un bosque de bambú", proporcion: "3 / 4" },
     ],
     acciones: [{ label: "Elige tu membresía", href: "/membresias" }],
   },

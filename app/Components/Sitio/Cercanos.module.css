@@ -40,3 +40,21 @@
 .creditos a {
   color: inherit;
 }
+
+/* Panorámica entera: ocupa el ancho y conserva su proporción, sin recorte. */
+.panoramica {
+  margin: clamp(18px, 2.4vw, 32px) 0 0;
+}
+
+.panoramica img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.panoramica figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--zg-tenue);
+}
