@@ -27,8 +27,8 @@ export default function Experiencias() {
         texto="Reserva tu entrada por el día o una cabaña, y conoce el club antes de hacerte socio."
         mensaje="Hola Zagari Resort Club, quiero conocer el club. ¿Cómo reservo una visita?"
         imagen={{
-          src: "/assets/images/amenities/element-agua-piscina-borde-infinito.webp",
-          alt: "Piscina de borde infinito del club con palmeras",
+          src: "/assets/images/heroes/piscina-cascada.webp",
+          alt: "Piscina del club con cascada rodeada de bosque",
         }}
       />
     </main>

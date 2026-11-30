@@ -85,3 +85,27 @@
     background: rgba(255, 255, 255, 0.12);
   }
 }
+
+/* Suelta: comparte fila con otra tarjeta, así que es más alta y el velo sube
+   desde abajo (el texto ocupa casi todo el ancho). */
+.suelta {
+  display: flex;
+  min-width: 0;
+}
+
+.suelta .banda {
+  flex: 1;
+  min-height: clamp(480px, 38vw, 620px);
+}
+
+.suelta .velo {
+  background: linear-gradient(0deg, rgba(3, 45, 32, 0.95) 0%, rgba(3, 45, 32, 0.78) 48%, rgba(3, 45, 32, 0.08) 100%);
+}
+
+.suelta .titulo {
+  font-size: clamp(2.2rem, 3.6vw, 3.4rem);
+}
+
+.suelta .imagen {
+  object-position: 86% 50%;
+}

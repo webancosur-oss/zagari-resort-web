@@ -38,7 +38,7 @@ const MENU: MenuItem[] = [
       {
         label: "Exclusivas",
         href: "/experiencias/exclusivas",
-        image: `${A}/element-agua-piscina-borde-infinito.webp`,
+        image: "/assets/images/heroes/piscina-infinita-montanas.webp",
         imageAlt: "Piscina de borde infinito del club",
       },
       {
@@ -81,7 +81,7 @@ const MENU: MenuItem[] = [
       {
         label: "Beneficios para propietarios",
         href: "/membresias/beneficios-propietarios",
-        image: `${A}/element-tierra-portico.webp`,
+        image: "/assets/images/heroes/portico-ingreso.webp",
         imageAlt: "Pórtico de entrada de Zagari",
       },
     ],

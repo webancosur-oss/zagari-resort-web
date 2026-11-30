@@ -1,7 +1,6 @@
-// El CRM de dev/produccion se elige en el servidor de la API.
-const API_BASE =
-  process.env.NEXT_PUBLIC_LEADS_API ??
-  "https://ancosur-api-production.up.railway.app";
+// Los leads pasan por el servidor del sitio (app/api/leads), que los registra
+// en el CRM con su clave: la clave nunca llega al navegador.
+const RUTA_LEADS = "/api/leads";
 
 export const PROYECTO = "Zagari Resort Club";
 
@@ -81,7 +80,7 @@ export async function enviarLead(
     const limite = setTimeout(() => control.abort(), 15000);
 
     const respuesta = await fetch(
-      `${API_BASE}/api/formularios`,
+      RUTA_LEADS,
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -109,9 +108,12 @@ export async function enviarLead(
         };
       }
 
+      const datos = (await respuesta.json().catch(() => null)) as { mensaje?: string } | null;
+
       return {
         ok: false,
         mensaje:
+          datos?.mensaje ??
           "No pudimos registrar tus datos. Revisa la información e inténtalo de nuevo.",
       };
     }

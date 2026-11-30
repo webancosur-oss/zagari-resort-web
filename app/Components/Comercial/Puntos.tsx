@@ -20,7 +20,7 @@ export default function Puntos() {
   const subir = PUNTOS.movimientos.filter((m) => m.sube);
 
   return (
-    <Reveal as="section" id="puntos" className={comun.seccion}>
+    <Reveal as="section" id="puntos" className={`${comun.seccion} ${comun.junta}`}>
       <div className={comun.inner}>
         <div className={styles.cabecera}>
           <Cabecera

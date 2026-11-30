@@ -2,6 +2,11 @@
   padding: clamp(56px, 8vw, 104px) 0;
 }
 
+/* Continúa la sección anterior del mismo fondo: no suma su aire de arriba. */
+.junta {
+  padding-top: 0;
+}
+
 .claro,
 .crema,
 .arena {

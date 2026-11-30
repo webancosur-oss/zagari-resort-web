@@ -123,8 +123,8 @@ export function Modelos() {
         <div className={styles.modelos}>
           <div className={styles.lodge} data-reveal data-entrada="sube">
             <Image
-              src="/assets/images/lotes/cabana-lodge.webp"
-              alt="Cabaña tipo lodge de dos pisos entre la vegetación de la Selva Central"
+              src="/assets/images/lotes/cabana-construida.webp"
+              alt="Cabaña de madera negra de dos pisos construida en Zagari, entre la vegetación"
               fill
               sizes="(min-width: 1024px) 34vw, 100vw"
             />
@@ -150,9 +150,17 @@ export function Modelos() {
                 </li>
               ))}
             </ul>
-            <p className={styles.nota}>{AVISO_IMAGENES}</p>
           </div>
         </div>
+
+        <ul className={styles.renders} aria-label="Renders de la cabaña lodge">
+          {LOTES.renders.map((r) => (
+            <li key={r.src} className={styles.render} data-reveal data-entrada="sube">
+              <Image src={r.src} alt={r.alt} fill sizes="(min-width: 1024px) 24vw, 50vw" />
+            </li>
+          ))}
+        </ul>
+        <p className={styles.nota}>{AVISO_IMAGENES}</p>
       </div>
     </Reveal>
   );

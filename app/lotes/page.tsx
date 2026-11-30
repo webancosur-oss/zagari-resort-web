@@ -36,8 +36,8 @@ export default function Lotes() {
         }
         texto={`Lotes desde ${LOTES.area.desde} hasta ${LOTES.area.hasta} m² dentro de Zagari Resort Club, con acceso al club desde el primer día.`}
         imagen={{
-          src: "/assets/images/lotes/domos.webp",
-          alt: "Cabañas con domo entre palmeras y jardines de Zagari",
+          src: "/assets/images/heroes/vista-aerea-camino.webp",
+          alt: "Vista aérea del camino de Zagari entre lotes y cerros cubiertos de bosque",
         }}
       />
       <Propietario />

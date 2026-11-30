@@ -39,14 +39,16 @@ export default async function PaginaMembresias({
         }
         texto="Pagas una vez, vuelves cuando quieras: mientras más vienes, más ganas."
         imagen={{
-          src: "/assets/images/amenities/element-agua-bar-piscina.webp",
-          alt: "Socios en el bar dentro de la piscina del club",
+          src: "/assets/images/membresias/hero-membresias.webp",
+          alt: "Tarjetas de socio Platino, Oro y Plata de Zagari Resort Club sobre la piscina del club",
+          posicion: "74% 50%",
         }}
       />
       <CategoriaProvider inicial={esCategoria(categoria) ? categoria : ""}>
         <Membresias />
         <Puntos />
-        <section className={comun.seccion}>
+        {/* Sin el aire de una sección completa: el botón cierra la de puntos. */}
+        <section style={{ marginTop: "calc(-1 * clamp(24px, 4vw, 56px))" }}>
           <div className={comun.inner}>
             <Link href="/preguntas" className={comun.boton}>
               Ver preguntas frecuentes

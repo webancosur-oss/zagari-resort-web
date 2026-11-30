@@ -371,3 +371,22 @@
     transition: none;
   }
 }
+
+/* Crédito de una foto con licencia libre: discreto, en la esquina de la imagen. */
+.creditoFoto {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 1;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(3, 45, 32, 0.55);
+  font-size: 11px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+}
+
+.creditoFoto:hover {
+  text-decoration: underline;
+}

@@ -53,8 +53,8 @@ export const DESTINOS: Destino[] = [
     resumen:
       "A 15 minutos de San Ramón y de la Carretera Central, entre el valle y la montaña. Un club donde la naturaleza y el descanso se unen alrededor de los cuatro elementos: aire, fuego, tierra y agua.",
     foto: {
-      src: `${A}/element-agua-piscina-borde-infinito.webp`,
-      alt: "Piscina de borde infinito de Zagari Resort Club rodeada de palmeras",
+      src: `${E}/abrazando-montana.webp`,
+      alt: "Visitante con los brazos abiertos frente a los cerros verdes de San Ramón",
     },
     datos: ["+20 amenidades", "Cabañas de alojamiento", "A 3 min del mirador El Mishasho"],
   },
@@ -66,10 +66,15 @@ export const DESTINOS: Destino[] = [
     resumen:
       "El próximo destino de Zagari Resort Club. Déjanos tus datos y serás de los primeros en conocer la apertura y sus beneficios de lanzamiento.",
     foto: {
-      src: `${L}/selva-catarata.webp`,
-      alt: "Bosque de la Selva Central con una catarata entre la montaña",
+      src: `${L}/oxapampa-ciudad.webp`,
+      alt: "Ciudad de Oxapampa con sus techos rojos al pie de la montaña",
     },
-    datos: ["Próxima apertura", "Prioridad para socios"],
+    credito: {
+      autor: "Baav",
+      licencia: "CC BY-SA 4.0",
+      fuente: "https://commons.wikimedia.org/wiki/File:Foto_panor%C3%A1mica_de_Oxapampa.jpg",
+    },
+    datos: ["Próxima apertura", "Prioridad para socios", "Beneficios de lanzamiento"],
   },
 ];
 
@@ -105,7 +110,7 @@ export const PROMOCIONES = [
     id: "propietario",
     titulo: "Sé propietario y vive el club desde el primer día",
     texto: "Tu lote en Zagari te da Membresía Oro el primer año sin costo y la distinción de Socio Fundador.",
-    foto: { src: `${H}/portico_familia.webp`, alt: "Familia en el pórtico de ingreso de Zagari Resort Club" },
+    foto: { src: `${L}/vista-aerea-lotes.webp`, alt: "Vista aérea de los lotes y el camino de Zagari entre cerros verdes" },
     enlace: { label: "Ver promociones", href: "/promociones#propietario" },
   },
   {
@@ -140,34 +145,28 @@ export const CERCANOS: Cercano[] = [
     nombre: "Mirador El Mishasho",
     distancia: "A 3 min del club",
     texto: "El mirador más cercano a Zagari, con vista abierta sobre el valle de Chanchamayo.",
-    foto: { src: `${E}/mirador-mishasho.jpg`, alt: "Mirador El Mishasho con vista al valle" },
+    foto: { src: `${P}/mirador-mishasho.webp`, alt: "Escultura del mishasho en el mirador, con el valle de Chanchamayo al fondo" },
   },
   {
     nombre: "Catarata El Tirol",
     distancia: "San Ramón",
     texto: "Una caminata entre la vegetación lleva a esta caída de agua, una de las más visitadas de San Ramón.",
-    foto: { src: `${P}/catarata-tirol.webp`, alt: "Catarata El Tirol cayendo entre la vegetación" },
-    credito: { autor: "Harleyca", licencia: "CC BY-SA 3.0", fuente: "https://commons.wikimedia.org/wiki/File:Catarata_Tirol.JPG" },
+    foto: { src: `${P}/catarata-el-tirol.webp`, alt: "Catarata El Tirol cayendo entre la vegetación" },
   },
   {
     nombre: "Mirador Los Antis",
     distancia: "San Ramón",
     texto: "Una roca sobre las nubes con el valle de Chanchamayo a tus pies: el atardecer más alto de San Ramón.",
     foto: {
-      src: `${P}/mirador-los-antis.webp`,
-      alt: "Dos personas sentadas sobre la roca del mirador Los Antis frente al valle de Chanchamayo",
+      src: `${P}/mirador-los-antis-roca.webp`,
+      alt: "Visitante sentada sobre la roca del mirador Los Antis frente al valle de Chanchamayo",
     },
   },
   {
     nombre: "Valle de San Ramón",
     distancia: "San Ramón",
     texto: "Ríos de montaña, puentes y bosque: el paisaje que rodea a la ciudad camino al club.",
-    foto: { src: `${P}/san-ramon.webp`, alt: "Río entre la montaña de San Ramón con un puente rojo" },
-    credito: {
-      autor: "Ivan Brehaut",
-      licencia: "CC BY-SA 4.0",
-      fuente: "https://commons.wikimedia.org/wiki/File:San_Ram%C3%B3n,_Chanchamayo,_Jun%C3%ADn._12.jpg",
-    },
+    foto: { src: `${P}/valle-san-ramon.webp`, alt: "Valle de San Ramón entre montañas verdes visto desde lo alto" },
   },
   {
     nombre: "Puente Kimiri",
@@ -193,6 +192,48 @@ export const CERCANOS: Cercano[] = [
     texto: "Su caída larga y delgada le da el nombre. Está muy cerca de Bayoz, ideal para un mismo paseo.",
     foto: { src: `${P}/velo-de-la-novia.webp`, alt: "Catarata Velo de la Novia entre el bosque" },
     credito: { autor: "Tomato356", licencia: "CC BY 3.0", fuente: "https://commons.wikimedia.org/wiki/File:Velo_de_la_Novia_Falls.jpg" },
+  },
+  {
+    nombre: "Catarata Agua Flor",
+    distancia: "Selva Central",
+    texto: "Dos caídas de agua entre paredes cubiertas de musgo que terminan en una poza clara.",
+    foto: { src: `${P}/catarata-agua-flor.webp`, alt: "Catarata Agua Flor con dos caídas sobre una poza" },
+  },
+  {
+    nombre: "Catarata La Encantada",
+    distancia: "Selva Central",
+    texto: "Una caída sobre roca rojiza y una poza verde escondida en el bosque.",
+    foto: { src: `${P}/catarata-la-encantada.webp`, alt: "Catarata La Encantada cayendo sobre una poza verde" },
+  },
+  {
+    nombre: "Ducha del Diablo",
+    distancia: "Selva Central",
+    texto: "El agua baja en abanico por una pared de roca, rodeada de vegetación.",
+    foto: { src: `${P}/ducha-del-diablo.webp`, alt: "Catarata Ducha del Diablo bajando por una pared de roca" },
+  },
+  {
+    nombre: "Piscinas naturales",
+    distancia: "Selva Central",
+    texto: "Pozas de agua turquesa formadas en la roca, bajo pequeñas cascadas.",
+    foto: { src: `${P}/piscinas-naturales.webp`, alt: "Poza natural de agua turquesa bajo una cascada" },
+  },
+  {
+    nombre: "Laguna Don Bosco",
+    distancia: "Selva Central",
+    texto: "Una laguna tranquila rodeada de bambú y platanales, con las montañas al fondo.",
+    foto: { src: `${P}/laguna-don-bosco.webp`, alt: "Laguna Don Bosco rodeada de vegetación con montañas al fondo" },
+  },
+  {
+    nombre: "La Promisora",
+    distancia: "Selva Central",
+    texto: "Un río de aguas claras que corre entre el bosque, con playas de piedra en sus orillas.",
+    foto: { src: `${P}/la-promisora.webp`, alt: "Río de La Promisora visto desde el aire entre el bosque" },
+  },
+  {
+    nombre: "Paseo Los Valientes",
+    distancia: "Selva Central",
+    texto: "Un camino tallado en la pared del cañón, sobre el río.",
+    foto: { src: `${P}/paseo-los-valientes.webp`, alt: "Camino tallado en la roca del cañón en el Paseo Los Valientes" },
   },
 ];
 
@@ -223,7 +264,7 @@ export const ELEMENTOS: Elemento[] = [
       {
         nombre: "Piscina infinita",
         texto: "Piscina con borde infinito para tus momentos de relajación.",
-        foto: { src: `${A}/element-agua-piscina-borde-infinito.webp`, alt: "Piscina de borde infinito con palmeras" },
+        foto: { src: `${A}/piscina-panoramica.webp`, alt: "Piscina de borde infinito del club con cascada y deck de madera" },
       },
       {
         nombre: "Bar en la piscina",
@@ -267,7 +308,7 @@ export const ELEMENTOS: Elemento[] = [
       {
         nombre: "Camping Zagari",
         texto: "Fogata y cielo abierto para dormir bajo las estrellas.",
-        foto: { src: `${A}/element-fuego-camping.webp`, alt: "Zona de camping de noche con fogata" },
+        foto: { src: `${A}/camping-fogata.webp`, alt: "Amigos alrededor de una fogata junto a una carpa en el camping de Zagari" },
       },
     ],
   },
@@ -299,7 +340,7 @@ export const ELEMENTOS: Elemento[] = [
       {
         nombre: "Cancha de fútbol y vóley",
         texto: "Grass y vista a la montaña para jugar en familia.",
-        foto: { src: `${A}/element-tierra-campo-futbol-voley.webp`, alt: "Cancha de fútbol y vóley del club" },
+        foto: { src: `${A}/campo-futbol.webp`, alt: "Cancha de césped del club con arco de fútbol, rodeada de árboles" },
       },
       {
         nombre: "Gimnasio equipado",
@@ -377,6 +418,16 @@ export const LOTES = {
     { nombre: "Cabaña de 2 habitaciones", foto: { src: `${L}/cabana-2-habitaciones.webp`, alt: "Cabaña de dos habitaciones en dos pisos" } },
     { nombre: "Cabaña de 3 habitaciones", foto: { src: `${L}/cabana-3-habitaciones.webp`, alt: "Cabaña de tres habitaciones con fachada de madera" } },
   ],
+  renders: [
+    { src: `${L}/render/exterior-dia.webp`, alt: "Render de la cabaña lodge en la ladera, con escaleras y terraza junto al río" },
+    { src: `${L}/render/exterior-noche.webp`, alt: "Render de la cabaña lodge iluminada al anochecer" },
+    { src: `${L}/render/fachada.webp`, alt: "Render de la fachada de vidrio de la cabaña lodge entre palmeras" },
+    { src: `${L}/render/sala.webp`, alt: "Render de la sala con ventanal hacia la terraza" },
+    { src: `${L}/render/comedor-cocina.webp`, alt: "Render del comedor y la cocina con techo de madera" },
+    { src: `${L}/render/habitacion-1.webp`, alt: "Render de una habitación con ventanal al bosque" },
+    { src: `${L}/render/habitacion-2.webp`, alt: "Render de una habitación con clóset abierto" },
+    { src: `${L}/render/bano.webp`, alt: "Render del baño con ducha de vidrio" },
+  ] satisfies Foto[],
   alquiler:
     "Convierte tu inversión en ingresos: alquila tu cabaña en plataformas como Airbnb y deja que tu lote trabaje para ti.",
   zonas: [
@@ -516,8 +567,8 @@ export const CAPITULOS: Capitulo[] = [
       },
     ],
     fotos: [
-      { src: "/assets/images/heroes/portico_familia.webp", alt: "Familia llegando al pórtico de Zagari Resort Club" },
-      { src: "/assets/images/lotes/domos.webp", alt: "Cabañas con domo entre palmeras" },
+      { src: "/assets/images/heroes/entrada-zagari.webp", alt: "Reja de ingreso y tótem de Zagari Resort Club" },
+      { src: "/assets/images/experiences/cosecha-biohuerto.webp", alt: "Visitante cosechando una fruta en el biohuerto" },
     ],
     acciones: [
       { label: "Quiero ser propietario", href: "/lotes", destacada: true },
@@ -555,7 +606,7 @@ export const CAPITULOS: Capitulo[] = [
     ],
     fotos: [
       { src: "/assets/images/amenities/element-tierra-restaurant.webp", alt: "Restaurante de madera del club" },
-      { src: "/assets/images/amenities/element-fuego-camping.webp", alt: "Amigos alrededor de una fogata en el camping" },
+      { src: "/assets/images/experiences/bosque-bambu.webp", alt: "Visitante entre los tallos de un bosque de bambú" },
     ],
     acciones: [{ label: "Elige tu membresía", href: "/membresias" }],
   },
@@ -579,8 +630,8 @@ export const CAPITULOS: Capitulo[] = [
       },
     ],
     fotos: [
-      { src: "/assets/images/amenities/element-agua-bar-piscina.webp", alt: "Bar dentro de la piscina del club" },
-      { src: "/assets/images/amenities/element-fuego-zona-espiritual.webp", alt: "Zona espiritual del club de noche" },
+      { src: "/assets/images/experiences/meditacion-terraza.webp", alt: "Pareja meditando en una terraza de madera entre montañas" },
+      { src: "/assets/images/experiences/amigas-mirador.webp", alt: "Dos amigas sentadas en la cima de una roca frente a las montañas" },
     ],
     acciones: [{ label: "Comparar categorías", href: "/membresias#beneficios" }],
   },

@@ -91,6 +91,11 @@ export default function DestinosInicio() {
               className={styles.imagen}
             />
             {!abierto && <span className={styles.sello}>Próximamente</span>}
+            {destino.credito && (
+              <a href={destino.credito.fuente} className={sitio.creditoFoto} target="_blank" rel="noopener noreferrer">
+                Foto: {destino.credito.autor} · {destino.credito.licencia}
+              </a>
+            )}
           </div>
 
           <div className={styles.cuerpo}>

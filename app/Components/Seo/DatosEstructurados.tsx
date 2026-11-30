@@ -40,7 +40,7 @@ const grafo = {
       logo: `${SITIO_URL}/assets/logo/zagari-logo-dark.svg`,
       image: [
         `${SITIO_URL}/assets/images/heroes/hero-tiger-poster.jpg`,
-        `${SITIO_URL}/assets/images/experiences/mirador-mishasho.jpg`,
+        `${SITIO_URL}/assets/images/cercanos/mirador-mishasho.webp`,
         `${SITIO_URL}/assets/images/experiences/experience1.webp`,
       ],
       telephone: TELEFONO,

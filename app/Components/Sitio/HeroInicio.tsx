@@ -10,8 +10,8 @@ export default function HeroInicio() {
     <section id="inicio" className={styles.hero} aria-labelledby="titulo-inicio">
       <div className={styles.escena}>
         <Image
-          src="/assets/images/heroes/zagari-hero.jpg"
-          alt="Piscina de Zagari Resort Club al atardecer, frente a las montañas de San Ramón"
+          src="/assets/images/heroes/piscina-infinita-montanas.webp"
+          alt="Piscina de borde infinito de Zagari Resort Club con cascada, frente a las montañas de San Ramón"
           fill
           preload
           sizes="100vw"

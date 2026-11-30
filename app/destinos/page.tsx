@@ -9,6 +9,7 @@ import Cercanos from "../Components/Sitio/Cercanos";
 import LlamadoFinal from "../Components/Sitio/LlamadoFinal";
 import { metadatosDe } from "../lib/sitio";
 
+import comun from "../Components/Comercial/comercial.module.css";
 import styles from "../page.module.css";
 
 export const metadata: Metadata = metadatosDe(
@@ -29,8 +30,8 @@ export default function Destinos() {
         }
         texto="Un club entre el valle y la montaña de la Selva Central, con cabañas para quedarte y lugares increíbles a pocos minutos."
         imagen={{
-          src: "/assets/images/experiences/experience9.webp",
-          alt: "Vista aérea de la piscina y los espacios de Zagari Resort Club en la montaña",
+          src: "/assets/images/heroes/valle-san-ramon.webp",
+          alt: "Valle de San Ramón entre las montañas de la Selva Central visto desde lo alto",
         }}
       />
       <Presentacion />
@@ -39,12 +40,18 @@ export default function Destinos() {
       </div>
       <CabanasClub />
       <Cercanos etiqueta="Qué visitar cerca" />
-      <Oxapampa />
-      <LlamadoFinal
-        titulo="Planea tu visita a San Ramón"
-        texto="Te ayudamos a elegir la fecha, reservar tu cabaña y llegar sin perderte."
-        mensaje="Hola Zagari Resort Club, quiero planear una visita a San Ramón."
-      />
+      {/* Los dos llamados comparten fila: Oxapampa pronto y San Ramón hoy. */}
+      <section className={`${comun.seccion} ${comun.junta}`}>
+        <div className={`${comun.inner} ${styles.duo}`}>
+          <Oxapampa suelta />
+          <LlamadoFinal
+            suelta
+            titulo="Planea tu visita a San Ramón"
+            texto="Te ayudamos a elegir la fecha, reservar tu cabaña y llegar sin perderte."
+            mensaje="Hola Zagari Resort Club, quiero planear una visita a San Ramón."
+          />
+        </div>
+      </section>
     </main>
   );
 }

@@ -181,30 +181,18 @@ export default function Membresias() {
                     )}
                     {/* La tarjeta física del socio: decorativa, el texto real va debajo. */}
                     <div
-                      className={`${styles.tarjeta} ${styles[c.id]}`}
+                      className={styles.tarjeta}
                       aria-hidden="true"
                       onPointerMove={inclinar}
                       onPointerLeave={soltar}
                     >
-                      <div className={styles.tarjetaArriba}>
-                        <Image
-                          src={
-                            c.id === "platino"
-                              ? "/assets/logo/zagari-logo-light.svg"
-                              : "/assets/logo/zagari-logo-dark.svg"
-                          }
-                          alt=""
-                          width={872}
-                          height={170}
-                          className={styles.logo}
-                        />
-                        <span className={styles.socio}>Socio</span>
-                      </div>
-                      <span className={styles.chip} />
-                      <div className={styles.tarjetaAbajo}>
-                        <span className={styles.metal}>{c.nombre}</span>
-                        <span className={styles.tipo}>{c.tarjeta}</span>
-                      </div>
+                      <Image
+                        src={`/assets/images/membresias/tarjeta-${c.id}.webp`}
+                        alt=""
+                        fill
+                        sizes="(min-width: 1024px) 30vw, 100vw"
+                        className={styles.tarjetaFoto}
+                      />
                     </div>
 
                     <div className={styles.cuerpo}>

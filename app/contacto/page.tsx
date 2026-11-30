@@ -61,8 +61,8 @@ export default async function Contacto({ searchParams }: { searchParams: Promise
         }
         texto="Membresías, cabañas, entradas por día o lotes: déjanos tus datos y un asesor te llamará."
         imagen={{
-          src: "/assets/images/heroes/portico_familia.webp",
-          alt: "Familia llegando al pórtico de Zagari Resort Club",
+          src: "/assets/images/heroes/portico-jaguar.webp",
+          alt: "Escultura de jaguar sobre una roca junto al pórtico con el logo de Zagari",
         }}
       />
       <ContactForm

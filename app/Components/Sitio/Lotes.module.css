@@ -99,7 +99,7 @@
 
 .lodge img {
   object-fit: cover;
-  object-position: 50% 88%;
+  object-position: 50% 60%;
 }
 
 .modelo {
@@ -123,6 +123,33 @@
 
 .modeloFoto img {
   object-fit: cover;
+}
+
+.renders {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(10px, 1.2vw, 16px);
+  margin: clamp(24px, 4vw, 48px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.render {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--zg-bosque-oscuro);
+}
+
+.render img {
+  object-fit: cover;
+}
+
+@media (min-width: 1024px) {
+  .renders {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
 
 .nota {
