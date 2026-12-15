@@ -1,6 +1,11 @@
 @import "./tokens.css";
 
 :root {
+  /* Tamaño y estilo únicos para los títulos principales */
+  --title-main: clamp(2rem, 3vw, 2.9rem);
+  --title-weight: 500;
+  --title-tracking: -0.035em;
+
   --background: var(--zg-blanco);
   --foreground: var(--zg-tinta);
 }

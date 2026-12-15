@@ -49,14 +49,14 @@
 .titulo {
   position: absolute;
   left: clamp(16px, 4vw, 64px);
-  bottom: clamp(20px, 3vw, 48px);
+  /* Alto suficiente para no quedar bajo el botón flotante de propietario. */
+  bottom: clamp(110px, 12vw, 170px);
   margin: 0;
   max-width: calc(100% - 32px);
-  font-size: clamp(2.5rem, 6.8vw, 6.6rem);
-  font-weight: 600;
-  line-height: 0.84;
-  letter-spacing: -0.05em;
-  text-transform: uppercase;
+  font-size: var(--title-main);
+  font-weight: var(--title-weight);
+  line-height: 1.02;
+  letter-spacing: var(--title-tracking);
   color: var(--zg-blanco);
 }
 

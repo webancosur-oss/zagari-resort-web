@@ -97,7 +97,7 @@
 
 .nombre {
   margin: 0;
-  font-size: clamp(2.2rem, 4.4vw, 3.4rem);
+  font-size: var(--title-main);
   line-height: 1;
   letter-spacing: -0.04em;
 }

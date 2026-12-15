@@ -45,7 +45,7 @@
 .title {
   margin: 0;
 
-  font-size: clamp(28px, 2.4vw + 18px, 46px);
+  font-size: var(--title-main);
 
   font-weight: 500;
 

@@ -20,13 +20,13 @@
 .title {
   margin: 0;
 
-  font-size: clamp(2.25rem, 4.6vw, 3.5rem);
+  font-size: var(--title-main);
 
-  font-weight: 400;
+  font-weight: var(--title-weight);
 
   line-height: 1;
 
-  letter-spacing: -0.02em;
+  letter-spacing: var(--title-tracking);
 
   text-align: center;
 
@@ -217,10 +217,10 @@
 }
 
 .conComplemento .title {
-  font-size: clamp(2rem, 4vw, 3.1rem);
-  font-weight: 500;
+  font-size: var(--title-main);
+  font-weight: var(--title-weight);
   line-height: 1.05;
-  letter-spacing: -0.035em;
+  letter-spacing: var(--title-tracking);
 }
 
 .conComplemento .lead {

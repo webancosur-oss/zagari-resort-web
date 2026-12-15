@@ -34,9 +34,9 @@
 .titulo {
   max-width: 14ch;
   margin: 0;
-  font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+  font-size: var(--title-main);
   line-height: 1;
-  letter-spacing: -0.04em;
+  letter-spacing: var(--title-tracking);
   text-wrap: balance;
 }
 

@@ -477,8 +477,10 @@ export const TIPOS_CABANA: TipoCabana[] = [
     resumen: "La escapada en pareja: una habitación con sala y baño propio, rodeada de jardín.",
     ambientes: [{ lista: ["Sala", "Habitación", "Baño"] }],
     fotos: [
-      { src: `${T}/superior-exterior.webp`, alt: "Cabaña de techo inclinado y madera negra entre árboles de mandarina" },
-      { src: `${T}/dormitorio-sala.webp`, alt: "Habitación de madera con cama doble y sala junto al ventanal" },
+      { src: `${T}/superior-nueva-fachada.webp`, alt: "Cabaña Superior de madera y vidrio elevada entre la vegetación" },
+      { src: `${T}/superior-nueva-sala.webp`, alt: "Sala de la Cabaña Superior con ventanal abierto al bosque" },
+      { src: `${T}/superior-nueva-habitacion.webp`, alt: "Habitación de la Cabaña Superior con cama doble y vista a los árboles" },
+      { src: `${T}/superior-nueva-bano.webp`, alt: "Baño de la Cabaña Superior" },
     ],
     plano: { src: `${T}/plano-superior.webp`, alt: "Plano de la Cabaña Superior: habitación con sala y baño, 25 m²", ancho: 794, alto: 618 },
   },

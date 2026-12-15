@@ -51,7 +51,7 @@
 .titulo {
   max-width: 22ch;
   margin: 0;
-  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+  font-size: var(--title-main);
   line-height: 1.08;
   color: var(--zg-tinta);
 }

@@ -127,9 +127,9 @@
 
 .titulo {
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-size: var(--title-main);
   line-height: 1.03;
-  letter-spacing: -0.035em;
+  letter-spacing: var(--title-tracking);
   text-wrap: balance;
 }
 

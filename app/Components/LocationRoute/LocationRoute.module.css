@@ -31,10 +31,10 @@
 .title {
   margin: 0;
   font-family: var(--font-display), "Inter", system-ui, sans-serif;
-  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
-  font-weight: 500;
+  font-size: var(--title-main);
+  font-weight: var(--title-weight);
   line-height: 1.08;
-  letter-spacing: -0.035em;
+  letter-spacing: var(--title-tracking);
   color: var(--zg-tinta);
   text-wrap: balance;
 }

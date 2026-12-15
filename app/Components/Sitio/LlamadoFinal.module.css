@@ -27,9 +27,9 @@
 
 .titulo {
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-size: var(--title-main);
   line-height: 1.02;
-  letter-spacing: -0.035em;
+  letter-spacing: var(--title-tracking);
 }
 
 .parrafo {
@@ -103,7 +103,7 @@
 }
 
 .suelta .titulo {
-  font-size: clamp(2.2rem, 3.6vw, 3.4rem);
+  font-size: var(--title-main);
 }
 
 .suelta .imagen {
