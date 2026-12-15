@@ -2,14 +2,13 @@
 
 import Image from "next/image";
 import { useEffect, useId, useState, type PointerEvent } from "react";
-import { ArrowRight, InfoCircle, TickCircle } from "reicon-react";
+import { ArrowRight, InfoCircle } from "reicon-react";
 
 import Reveal from "../Reveal/Reveal";
 import { desplazarA } from "../SmoothScroll/SmoothScroll";
 import { useToast } from "../ui/Toast/ToastProvider";
 import {
   AVISO_MODELO,
-  BENEFICIOS,
   CATEGORIAS,
   type Categoria,
 } from "../../lib/modelo";
@@ -20,15 +19,6 @@ import { useCategoria } from "./CategoriaElegida";
 import comun from "./comercial.module.css";
 import sitio from "../Sitio/sitio.module.css";
 import styles from "./Membresias.module.css";
-
-// Los cuatro beneficios que más distinguen una categoría de otra.
-const CLAVE = [
-  "Ingreso al club",
-  "Invitados sin costo",
-  "Restaurante, bar y market",
-  "Cabañas",
-];
-const DESTACADOS = BENEFICIOS.filter((b) => CLAVE.includes(b.servicio));
 
 /** Inclinación máxima de la tarjeta, en grados. */
 const INCLINACION = 9;
@@ -199,20 +189,6 @@ export default function Membresias() {
                       <h3 className={`display ${styles.nombre}`}>
                         Membresía {c.nombre}
                       </h3>
-                      <p className={styles.queEs}>{c.queEs}</p>
-
-                      <p className={styles.precio}>{c.quienLaTiene}</p>
-
-                      <ul className={styles.beneficios}>
-                        {DESTACADOS.map((b) => (
-                          <li key={b.servicio}>
-                            <TickCircle size={18} aria-hidden="true" />
-                            <span>
-                              <strong>{b.servicio}:</strong> {b[c.id]}
-                            </span>
-                          </li>
-                        ))}
-                      </ul>
 
                       <button
                         type="button"
